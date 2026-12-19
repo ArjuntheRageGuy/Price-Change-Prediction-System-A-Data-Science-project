@@ -40,3 +40,6 @@ The feed contains the daily unweighted average of available NCR market observati
 
 ## Testing if the "Upload CSV" thing works
 You download one of the CSV files in the "data" folder and see if something happens, where there's a line for the price range with a midpoint in it, or a line graph if using a CSV file that follows the template that's given in the site when clicking "CSV template" in there.
+
+## The functional site in question based on all of these
+https://arjuntherageguy.github.io/Price-Change-Prediction-System-A-Data-Science-project/
