@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c2c">
+  <title>Presyo — Market Price Outlook</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Presyo home">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20c0-6 2-10 7-14-1 7-3 11-7 14Zm0 0c-.5-4-2-7-6-10 0 5 2 8 6 10Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 20v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        presyo
+      </a>
+      <p class="side-label">Workspace</p>
+      <nav class="nav">
+        <a class="active" href="#overview" aria-current="page"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.7"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.7"/></svg>Overview</a>
+        <a href="#price-trends"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5m0 14h16M7 15l4-4 3 2 5-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 7h3v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Price trends</a>
+        <a href="#prices"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6.5h16M4 12h16M4 17.5h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="6.5" r="2" fill="#123c2c" stroke="currentColor" stroke-width="1.5"/><circle cx="15" cy="12" r="2" fill="#123c2c" stroke="currentColor" stroke-width="1.5"/></svg>Commodities</a>
+        <a href="#forecast"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5v3m0 11v3m8.5-8.5h-3m-11 0h-3m14.01-6.01-2.12 2.12m-7.78 7.78-2.12 2.12m12.02 0-2.12-2.12m-7.78-7.78-2.12-2.12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/></svg>Market outlook</a>
+        <a href="#model-lab"><svg viewBox="0 0 24 24" fill="none"><path d="M5 19V9m7 10V5m7 14v-7M3 19.5h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5" cy="7" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="3" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="19" cy="10" r="2" stroke="currentColor" stroke-width="1.5"/></svg>Data science</a>
+      </nav>
+      <div class="side-bottom">
+        <div class="help-card">
+          <strong>Know before you go</strong>
+          <p>Use local market signals to plan your next trip to the palengke.</p>
+          <a href="#prices">Explore prices&nbsp; →</a>
+        </div>
+        <div class="profile">
+          <div class="avatar">PM</div>
+          <div><div class="profile-name">Market observer</div><div class="profile-role">Public dashboard</div></div>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <button class="icon-button mobile-menu" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        <div class="crumb">Market intelligence&nbsp; / &nbsp;<strong>Overview</strong></div>
+        <div class="top-actions">
+          <span class="live-badge" id="data-mode-badge"><span class="live-dot"></span>Market outlook demo</span>
+          <button class="icon-button" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="none"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Zm-8 12h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </header>
+
+      <div class="content" id="overview">
+        <section class="heading-row">
+          <div>
+            <div class="eyebrow"><svg viewBox="0 0 24 24" fill="none"><path d="M12 20c0-6 2-10 7-14-1 7-3 11-7 14Zm0 0c-.5-4-2-7-6-10 0 5 2 8 6 10Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Philippine market watch</div>
+            <h1>Price outlook</h1>
+            <p class="subtitle">A clearer view of today’s essential food prices and what may come next.</p>
+          </div>
+          <label class="date-control">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="15.5" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 3.5v3M16.5 3.5v3M3.5 9.5h17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <span>Market area</span>
+            <select id="region-select" aria-label="Market area">
+              <option value="Metro Manila">Metro Manila</option>
+              <option value="Central Luzon">Central Luzon</option>
+              <option value="Cebu City">Cebu City</option>
+              <option value="Davao City">Davao City</option>
+            </select>
+            <svg viewBox="0 0 24 24" fill="none"><path d="m7 10 5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </label>
+        </section>
+        <div class="feed-status" id="da-feed-status" role="status" aria-live="polite">
+          <span id="da-feed-message">Loading official DA price reports…</span>
+          <a id="da-report-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Open latest DA report</a>
+        </div>
+
+        <section class="stats" aria-label="Price summary">
+          <article class="stat-card">
+            <div class="stat-top"><span>Tracked commodities</span><span class="stat-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m4.5 7.7 7.5 4.2 7.5-4.2M12 12v8.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span></div>
+            <div class="stat-value" id="tracked-count">08 <span class="stat-unit">essentials</span></div><div class="stat-note">Across key food categories</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Avg. weekly price change</span><span class="stat-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 17 10 11l4 4 6-8m-6 0h6v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <div class="stat-value"><span class="trend up" id="weekly-change">↑ 1.8%</span></div><div class="stat-note">Unweighted mean across monitored items</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Prices trending up</span><span class="stat-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 17 10 11l4 4 6-8m-6 0h6v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <div class="stat-value" id="rising-count">05 <span class="stat-unit">commodities</span></div><div class="stat-note">Of 8 monitored in this area</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Selected model forecast</span><span class="stat-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 17 10 11l4 4 6-8m-6 0h6v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <div class="stat-value"><span class="trend up" id="outlook-value">↑ 1.6%</span></div><div class="stat-note">7-day change for selected commodity</div>
+          </article>
+        </section>
+
+        <section class="dashboard-grid" id="price-trends">
+          <article class="panel" id="price-trend-panel">
+            <div class="panel-head">
+              <div><h2 class="panel-title">Price trend &amp; forecast</h2><p class="panel-subtitle">Observed market prices with a short-term outlook</p></div>
+              <label class="filter-control">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16l-6.5 7.5v5L10.5 20v-7.5L4 5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                <select id="commodity-select" aria-label="Commodity">
+                  <option value="Rice">Rice (regular milled)</option>
+                  <option value="Chicken">Chicken (whole)</option>
+                  <option value="Pork">Pork (kasim)</option>
+                  <option value="Tomato">Tomato</option>
+                  <option value="Onion">Red onion</option>
+                  <option value="Egg">Egg (medium)</option>
+                </select>
+              </label>
+            </div>
+            <div class="chart-legend"><span class="legend-item"><i class="legend-line"></i>Observed</span><span class="legend-item"><i class="legend-dash"></i>Forecast</span></div>
+            <div class="chart-wrap"><svg id="price-chart" viewBox="0 0 640 230" role="img" aria-label="Observed and forecast market price chart"></svg></div>
+            <div class="chart-foot"><span id="chart-date-0">—</span><span id="chart-date-1">—</span><span id="chart-date-2">—</span><span id="chart-date-3">—</span><span id="chart-date-4">—</span><span id="chart-date-5">Forecast</span></div>
+          </article>
+          <article class="panel forecast-card" id="forecast">
+            <div class="panel-head">
+              <div><h2 class="panel-title">7-day price outlook</h2><p class="panel-subtitle">For <span id="forecast-commodity">Rice</span> in <span class="region-name">Metro Manila</span></p></div>
+              <span class="confidence">EXPERIMENTAL BASELINE</span>
+            </div>
+            <div class="forecast-label" id="forecast-label">Model estimate</div>
+            <div class="forecast-price"><span id="forecast-price">₱ 48.20</span><small>/ <span id="forecast-unit">kg</span></small></div>
+            <div class="forecast-change" id="forecast-change">↑ 2.4% <span>from current price</span></div>
+            <div class="forecast-divider"></div>
+            <div class="forecast-bottom">
+              <div><span>Current average</span><strong id="current-price">₱ 47.07 / kg</strong></div>
+              <div><span>Approx. error range</span><strong id="expected-range">₱46.80 – ₱49.10</strong><span id="range-unit">/ kg</span></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="table-panel" id="prices">
+          <div class="table-header">
+            <div><h2 class="panel-title">Essential commodity prices</h2><p class="panel-subtitle">Daily monitored retail prices · <span class="region-name">Metro Manila</span></p></div>
+            <div class="table-actions">
+              <label class="search"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><input id="search-input" type="search" placeholder="Search commodity..." aria-label="Search commodity"></label>
+              <button class="export-button" id="export-button"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5v11m0 0 4-4m-4 4-4-4M4 16v4h16v-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Export data</span></button>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Commodity</th><th>Today’s avg.</th><th>Last week</th><th>Change</th><th>7-day signal</th><th>Forecast avg.</th></tr></thead>
+              <tbody id="commodity-rows"></tbody>
+            </table>
+          </div>
+          <div class="pagination"><span id="table-count">Showing 8 of 8 commodities</span><div class="page-buttons"><button class="page-button" aria-label="Previous page">‹</button><button class="page-button active" aria-current="page">1</button><button class="page-button" aria-label="Next page">›</button></div></div>
+        </section>
+        <section class="panel model-lab" id="model-lab" aria-labelledby="model-title">
+          <div class="model-lab-header">
+            <div>
+              <div class="eyebrow">Forecasting workspace</div>
+              <h2 class="model-lab-title" id="model-title">Data science &amp; model evaluation</h2>
+              <p class="model-lab-intro">Inspect the selected commodity’s history, train a time-series baseline, and test it on later observations it did not train on.</p>
+            </div>
+            <div class="model-actions">
+              <label class="model-button" for="csv-file"><svg viewBox="0 0 24 24" fill="none"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 14v5h14v-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Upload CSV</label>
+              <input id="csv-file" type="file" accept=".csv,text/csv" aria-label="Upload price CSV">
+              <button class="model-button" id="template-button" type="button">CSV template</button>
+              <button class="model-button" id="demo-button" type="button">Use demo data</button>
+              <button class="model-button primary" id="train-button" type="button">Run model</button>
+            </div>
+          </div>
+          <div class="model-message" id="model-message" role="status" aria-live="polite"></div>
+          <div class="model-layout">
+            <div class="model-left">
+              <p class="model-section-label">Chronological holdout evaluation</p>
+              <div class="metric-grid">
+                <div class="model-metric"><span>Mean absolute error</span><strong id="metric-mae">—</strong><small>PHP per unit</small></div>
+                <div class="model-metric"><span>Root mean squared error</span><strong id="metric-rmse">—</strong><small>PHP per unit</small></div>
+                <div class="model-metric"><span>Mean absolute % error</span><strong id="metric-mape">—</strong><small>Lower is better</small></div>
+              </div>
+              <div class="split-info">
+                <span>Observations <strong id="observation-count">—</strong></span>
+                <span>Train <strong id="train-count">—</strong></span>
+                <span>Test <strong id="test-count">—</strong></span>
+                <span>Model <strong>Trend + weekly seasonality</strong></span>
+              </div>
+            </div>
+            <aside class="model-output">
+              <h3>7-day model forecast</h3>
+              <p id="model-series-label">Selected commodity · selected market</p>
+              <div class="model-prediction" id="model-prediction">— <small>/ unit</small></div>
+              <div class="model-range" id="model-range">Expected range: —</div>
+              <p class="model-note">Baseline: log-price linear regression with weekly sine/cosine terms. Dates are sorted, duplicate days averaged, and the latest 20% held out for evaluation before refitting on all rows. CSV needs date and commodity plus either price or price_low and price_high; unit and region are optional. A single-date range guide is displayed as a snapshot, not used as forecast history. Forecasts need at least 14 unique dates for the same item.</p>
+            </aside>
+          </div>
+        </section>
+        <p class="disclaimer">Connecting to official DA price reports. If the feed is unavailable, the displayed demo values are illustrative and not official observations.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="models/price-forecast.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

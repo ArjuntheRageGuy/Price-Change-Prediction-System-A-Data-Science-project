@@ -1,0 +1,140 @@
+date,commodity,price,region
+12/1/2026,Glutinous Rice,62,Region I
+12/2/2026,Special Rice,61.5,Region II
+12/3/2026,Premium Rice,56.5,Region III
+12/4/2026,Well Milled Rice,49.5,Region IV
+12/5/2026,Regular Rice,45.5,Region V
+12/6/2026,Glutinous Rice,85,Region VI
+12/7/2026,Special Rice,60,Region VII
+12/8/2026,Premium Rice,52.5,Region VIII
+12/9/2026,Well Milled Rice,49,Region IX
+12/10/2026,Regular Rice,46,Region X
+12/11/2026,Alumahan,340,Region XI
+12/12/2026,Bangus (Medium),225,Region I
+12/13/2026,"Salmon Belly, Imported",455,Region II
+12/14/2026,Squid (Pusit Bisaya),520,Region III
+12/15/2026,Premium Rice,62.55,Region III
+12/16/2026,Premium Rice,88.19,Region III
+12/17/2026,Premium Rice,74.49,Region III
+12/18/2026,Premium Rice,100.65,Region III
+12/19/2026,Premium Rice,83.04,Region III
+12/20/2026,Premium Rice,47.2,Region III
+12/21/2026,Premium Rice,42.1,Region III
+12/22/2026,Premium Rice,109.76,Region III
+12/23/2026,Premium Rice,70.8,Region III
+12/24/2026,Premium Rice,110.44,Region III
+12/25/2026,Premium Rice,6.18,Region III
+12/27/2026,Premium Rice,56.56,Region III
+12/28/2026,Premium Rice,64.87,Region VIII
+12/29/2026,Premium Rice,90.62,Region VIII
+12/30/2026,Premium Rice,92.11,Region VIII
+12/31/2026,Premium Rice,61.43,Region VIII
+1/1/2027,Premium Rice,16.72,Region VIII
+1/2/2027,Premium Rice,18.35,Region VIII
+1/3/2027,Premium Rice,3.73,Region VIII
+1/4/2027,Premium Rice,42.83,Region VIII
+1/5/2027,Premium Rice,69.91,Region VIII
+1/6/2027,Premium Rice,19.2,Region VIII
+1/7/2027,Premium Rice,110.85,Region VIII
+1/8/2027,Premium Rice,64.02,Region VIII
+1/10/2027,Premium Rice,4.65,Region VIII
+1/11/2027,Regular Rice,74.51,Region X
+1/12/2027,Regular Rice,47.3,Region X
+1/13/2027,Regular Rice,36.94,Region X
+1/14/2027,Regular Rice,89.53,Region X
+1/15/2027,Regular Rice,9.18,Region X
+1/16/2027,Regular Rice,44.96,Region X
+1/17/2027,Regular Rice,29.62,Region X
+1/18/2027,Regular Rice,104.58,Region X
+1/19/2027,Regular Rice,26.11,Region X
+1/20/2027,Regular Rice,97.39,Region X
+1/21/2027,Regular Rice,29.84,Region X
+1/22/2027,Regular Rice,31.55,Region X
+1/23/2027,Glutinous Rice,,Region VI
+1/24/2027,Glutinous Rice,,Region VI
+1/25/2027,Glutinous Rice,,Region VI
+1/26/2027,Glutinous Rice,,Region VI
+1/27/2027,Glutinous Rice,,Region VI
+1/28/2027,Glutinous Rice,,Region VI
+1/29/2027,Glutinous Rice,,Region VI
+1/30/2027,Glutinous Rice,,Region VI
+1/31/2027,Glutinous Rice,,Region VI
+2/1/2027,Glutinous Rice,,Region VI
+2/2/2027,Glutinous Rice,,Region VI
+2/3/2027,Glutinous Rice,,Region VI
+2/4/2027,Special Rice,,Region VII
+2/5/2027,Special Rice,,Region VII
+2/6/2027,Special Rice,,Region VII
+2/7/2027,Special Rice,,Region VII
+2/8/2027,Special Rice,,Region VII
+2/9/2027,Special Rice,,Region VII
+2/10/2027,Special Rice,,Region VII
+2/11/2027,Special Rice,,Region VII
+2/12/2027,Special Rice,,Region VII
+2/13/2027,Special Rice,,Region VII
+2/14/2027,Special Rice,,Region VII
+2/15/2027,Special Rice,,Region VII
+2/16/2027,Well Milled Rice,,Region IX
+2/17/2027,Well Milled Rice,,Region IX
+2/18/2027,Well Milled Rice,,Region IX
+2/19/2027,Well Milled Rice,,Region IX
+2/20/2027,Well Milled Rice,,Region IX
+2/21/2027,Well Milled Rice,,Region IX
+2/22/2027,Well Milled Rice,,Region IX
+2/23/2027,Well Milled Rice,,Region IX
+2/24/2027,Well Milled Rice,,Region IX
+2/25/2027,Well Milled Rice,,Region IX
+2/26/2027,Well Milled Rice,,Region IX
+2/27/2027,Well Milled Rice,,Region IX
+2/28/2027,Alumahan,,Region XI
+3/1/2027,Alumahan,,Region XI
+3/3/2027,Alumahan,,Region XI
+3/4/2027,Alumahan,,Region XI
+3/5/2027,Alumahan,,Region XI
+3/6/2027,Alumahan,,Region XI
+3/7/2027,Alumahan,,Region XI
+3/8/2027,Alumahan,,Region XI
+3/9/2027,Alumahan,,Region XI
+3/10/2027,Alumahan,,Region XI
+3/11/2027,Alumahan,,Region XI
+3/12/2027,Alumahan,,Region XI
+3/13/2027,Alumahan,,Region XI
+3/14/2027,Bangus (Medium),,Region I
+3/15/2027,Bangus (Medium),,Region I
+3/16/2027,Bangus (Medium),,Region I
+3/17/2027,Bangus (Medium),,Region I
+3/18/2027,Bangus (Medium),,Region I
+3/19/2027,Bangus (Medium),,Region I
+3/20/2027,Bangus (Medium),,Region I
+3/21/2027,Bangus (Medium),,Region I
+3/22/2027,Bangus (Medium),,Region I
+3/23/2027,Bangus (Medium),,Region I
+3/24/2027,Bangus (Medium),,Region I
+3/25/2027,Bangus (Medium),,Region I
+3/26/2027,Bangus (Medium),,Region I
+3/27/2027,"Salmon Belly, Imported",,Region II
+3/28/2027,"Salmon Belly, Imported",,Region II
+3/29/2027,"Salmon Belly, Imported",,Region II
+3/30/2027,"Salmon Belly, Imported",,Region II
+3/31/2027,"Salmon Belly, Imported",,Region II
+4/1/2027,"Salmon Belly, Imported",,Region II
+4/2/2027,"Salmon Belly, Imported",,Region II
+4/3/2027,"Salmon Belly, Imported",,Region II
+4/4/2027,"Salmon Belly, Imported",,Region II
+4/5/2027,"Salmon Belly, Imported",,Region II
+4/6/2027,"Salmon Belly, Imported",,Region II
+4/7/2027,"Salmon Belly, Imported",,Region II
+4/8/2027,"Salmon Belly, Imported",,Region II
+4/9/2027,Squid (Pusit Bisaya),,Region III
+4/10/2027,Squid (Pusit Bisaya),,Region III
+4/11/2027,Squid (Pusit Bisaya),,Region III
+4/12/2027,Squid (Pusit Bisaya),,Region III
+4/13/2027,Squid (Pusit Bisaya),,Region III
+4/14/2027,Squid (Pusit Bisaya),,Region III
+4/15/2027,Squid (Pusit Bisaya),,Region III
+4/16/2027,Squid (Pusit Bisaya),,Region III
+4/17/2027,Squid (Pusit Bisaya),,Region III
+4/18/2027,Squid (Pusit Bisaya),,Region III
+4/19/2027,Squid (Pusit Bisaya),,Region III
+4/20/2027,Squid (Pusit Bisaya),,Region III
+4/21/2027,Squid (Pusit Bisaya),,Region III
