@@ -1,0 +1,56 @@
+name: Update DA price feed
+
+on:
+  schedule:
+    - cron: "15 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install PDF parser
+        run: python -m pip install -r requirements.txt
+      - name: Refresh official DA observations
+        run: python scripts/update_da_feed.py
+      - name: Save updated feed history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/da-live-feed.json
+          if git diff --cached --quiet; then
+            echo "No new DA price data to publish."
+          else
+            git commit -m "Refresh DA price feed" -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
+            git push
+          fi
+      - name: Prepare website
+        run: |
+          mkdir -p _site/src _site/models _site/data
+          cp index.html _site/
+          cp src/styles.css src/app.js _site/src/
+          cp models/price-forecast.js _site/models/
+          cp data/da-live-feed.json _site/data/
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
