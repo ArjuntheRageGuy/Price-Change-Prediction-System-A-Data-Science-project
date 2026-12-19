@@ -27,4 +27,4 @@ Open `http://127.0.0.1:8000/`. The page must be served over HTTP for its browser
 
 The workflow in `.github/workflows/update-da-feed.yml` runs daily and can also be started manually from the repository's **Actions** tab. It commits `data/da-live-feed.json` only when new or changed observations are found, then deploys the static site and feed. For this to work, enable GitHub Actions, allow the workflow token to write repository contents, and set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
 
-If extraction fails because DA changes the PDF layout, the workflow reports a failure and does not replace the previously generated feed.
+If the DA endpoint times out or extraction fails because the report layout changed, the workflow reports the refresh failure and still deploys the last committed feed. It does not replace the feed with partial data.

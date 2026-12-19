@@ -26,8 +26,11 @@ jobs:
       - name: Install PDF parser
         run: python -m pip install -r requirements.txt
       - name: Refresh official DA observations
+        id: refresh
+        continue-on-error: true
         run: python scripts/update_da_feed.py
       - name: Save updated feed history
+        if: steps.refresh.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -54,3 +57,6 @@ jobs:
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Report feed refresh failure
+        if: steps.refresh.outcome == 'failure'
+        run: echo "::warning::DA feed refresh failed; the site was deployed with the last committed feed. Review the refresh step logs."
