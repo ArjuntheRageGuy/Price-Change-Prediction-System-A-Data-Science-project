@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "DA Agribusiness and Marketing Assistance Service",
   "source_page": "https://www.da.gov.ph/price-monitoring/",
-  "source_date": "2026-12-20",
-  "source_url": "https://www.da.gov.ph/wp-content/uploads/2026/12/Price-Monitoring-December-20-2026.pdf",
-  "updated_at": "2026-12-21T07:15:39Z",
+  "source_date": "2026-12-21",
+  "source_url": "https://www.da.gov.ph/wp-content/uploads/2026/12/Price-Monitoring-December-21-2026.pdf",
+  "updated_at": "2026-12-22T07:31:59Z",
   "reports": [
     {
       "date": "2026-12-05",
@@ -100,6 +100,12 @@
       "date": "2026-12-20",
       "url": "https://www.da.gov.ph/wp-content/uploads/2026/12/Price-Monitoring-December-20-2026.pdf",
       "market_count": 31,
+      "commodity_count": 27
+    },
+    {
+      "date": "2026-12-21",
+      "url": "https://www.da.gov.ph/wp-content/uploads/2026/12/Price-Monitoring-December-21-2026.pdf",
+      "market_count": 29,
       "commodity_count": 27
     }
   ],
@@ -3559,6 +3565,222 @@
       "unit": "kg",
       "region": "Metro Manila",
       "market_count": 31
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Ampalaya",
+      "price": 92.41,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Bangus",
+      "price": 269.82,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 28
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Cabbage",
+      "price": 220.18,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 28
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Calamansi",
+      "price": 156.72,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Carrots (Local)",
+      "price": 122.88,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 26
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Chayote",
+      "price": 52.93,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Chili (Green)",
+      "price": 126.03,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Egg (Medium)",
+      "price": 8.19,
+      "unit": "piece",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Eggplant",
+      "price": 87.41,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Fresh Pork (Kasim) (Imported)",
+      "price": 263.96,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 12
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Fresh Pork (Kasim) (Local)",
+      "price": 317.76,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Fresh Pork Liempo (Imported)",
+      "price": 317.92,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 12
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Fresh Pork Liempo (Local)",
+      "price": 374.48,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Fresh Whole Chicken",
+      "price": 201.79,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 28
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Galunggong (Local)",
+      "price": 301.2,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 25
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Pechay Baguio",
+      "price": 80.0,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Premium Rice (Imported)",
+      "price": 55.83,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Premium Rice (Local)",
+      "price": 55.36,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Red Chili (Local)",
+      "price": 191.21,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Red Onion (Local)",
+      "price": 154.05,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Regular Milled (Local)",
+      "price": 46.19,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 18
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Sugar (Refined)",
+      "price": 82.29,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Tilapia",
+      "price": 157.86,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 28
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Tomato",
+      "price": 72.93,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Well-milled Rice (Imported)",
+      "price": 48.98,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 20
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "Well-milled Rice (Local)",
+      "price": 49.63,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 26
+    },
+    {
+      "date": "2026-12-21",
+      "commodity": "White Potato (Local)",
+      "price": 130.69,
+      "unit": "kg",
+      "region": "Metro Manila",
+      "market_count": 29
     }
   ]
 }
